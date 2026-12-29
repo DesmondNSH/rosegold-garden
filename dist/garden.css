@@ -1,0 +1,27 @@
+summary{display:flex;align-items:center;justify-content:space-between;gap:12px}
+summary:focus{outline:none}summary:focus-visible{outline:2px solid #c6865f;outline-offset:4px;border-radius:3px}
+summary:after,details[open] summary:after{content:'';width:16px;height:16px;flex:none;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;transition:transform .4s,background-size .4s}
+details[open]:not(.closing) summary:after{transform:rotate(180deg);background-size:100% 2px,2px 0}
+details p{margin:0;padding:0 0 24px}
+#story{--top:82px;scroll-margin-top:0}
+/* In-flow runway keeps the story pinned until the next section catches up. */
+#story::after{content:"";display:block;height:16svh}
+#story .story{position:sticky;top:var(--top);padding-block:clamp(32px,6svh,76px)}
+#plant{position:relative;height:min(72svh,46vw);width:100%}
+#sprig{pointer-events:none;z-index:3;position:fixed;left:0;top:0;overflow:visible;transform-origin:0 0;width:360px;height:560px;will-change:transform}
+#plant #sprig{position:absolute}
+#sprig .leaf{animation:rustle 4.8s ease-in-out infinite alternate;transform-origin:0 0}
+@keyframes rustle{from{transform:rotate(-2deg)}to{transform:rotate(3deg)}}
+#sprig .wing{animation:flutter .28s infinite alternate ease-in-out}
+@keyframes flutter{to{transform:scaleX(.28)}}
+#story i{color:color-mix(in srgb,#193e34,#a24e40 var(--pink,0%))}
+.group,.rooms{padding-right:12%}
+@media(max-width:950px){
+#story .story{gap:18px;justify-content:center}
+#plant{height:min(35svh,330px)}
+#story h2{margin:12px 0 18px}#story p{margin-bottom:12px}
+.group,.rooms{padding-right:14%}
+}
+@media(max-width:650px){#story{--top:66px}#story .story{padding-block:3svh}#story h2{font-size:43px}#story h2 br{display:none}#story h2 br:after{content:" "}#story p{font-size:16px}.room span{font-size:21px}.room{gap:8px;text-align:left}.room span{flex:1}}
+@media(prefers-reduced-motion:reduce){#story::after{display:none}#story .story{position:relative;top:0}}
+#plant{animation:none}html{overflow-x:clip}@media(max-width:950px){#story .story{gap:32px}}

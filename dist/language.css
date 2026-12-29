@@ -1,0 +1,44 @@
+.languages{display:flex;align-items:center;gap:1px;font:15px D,sans-serif}
+.languages a{min-height:44px;min-width:42px;padding:0 5px;position:relative}
+.languages a[aria-current=page]{color:#984930;font-weight:bold}
+.languages a[aria-current=page]:after{content:'';position:absolute;bottom:4px;left:20%;right:20%;height:2px;background:currentColor}
+#dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+dialog{max-height:90dvh;overflow-y:auto;overscroll-behavior:contain}
+dialog input,dialog select,dialog textarea{display:block;box-sizing:border-box;margin-top:4px;min-height:46px;line-height:1.35;max-width:100%}
+dialog input[type=date]{min-width:0;width:100%;text-align:left;padding:10px 12px;min-height:48px;color-scheme:light}
+dialog input::-webkit-date-and-time-value{text-align:left;min-height:1.35em}
+dialog label{line-height:1.35}dialog .close{width:40px;height:40px}
+html:lang(zh) h1,html:lang(zh) h2,html:lang(zh) h3,html:lang(zh) i{line-height:1.23;letter-spacing:0;font-family:'Songti SC','Noto Serif SC',serif;font-style:normal}
+html:lang(zh) h1{font-size:min(5.4vw,8.3svh)}
+html:lang(zh) .short{font-size:18px}
+html:lang(ms) h1{font-size:min(6vw,10svh)}
+html:lang(ms) .late h2{font-size:min(5vw,8svh)}
+@media(max-width:1100px){header{padding-inline:3%}nav{gap:1.5vw}}
+@media(max-width:950px){.languages{margin-left:auto}}
+@media(max-width:650px){
+header{gap:4px;padding-inline:3%}.languages{font-size:14px}.languages a{min-width:36px;padding:0 4px}.menu{min-width:32px}
+#dates{grid-template-columns:minmax(0,1fr);gap:0}
+dialog{width:min(94vw,480px);padding:18px;max-height:91svh}
+dialog h3{font-size:30px;margin:5px 0 18px}dialog .row{align-items:flex-end}
+html:lang(zh) h1{font-size:min(9vw,6.3svh)}
+html:lang(zh) .short{font-size:14px}
+html:lang(ms) h1{font-size:min(10.2vw,7svh)}
+html:lang(ms) .late h2{font-size:36px}
+html:lang(ms) .actions{gap:10px;font-size:13px}html:lang(ms) .actions .btn{padding-inline:12px;font-size:13px}
+html:lang(ms) .prices strong{font-size:17px}
+html:lang(ms) #rate h3{font-size:26px}
+html:lang(ms) .short{font-size:13px}
+}
+@media(max-width:365px){.brand{font-size:18px}.brand img{width:29px}.languages a{min-width:32px}.languages{font-size:13px}}
+#roomLimit{display:block;font-size:14px;margin-top:4px;color:#51675e}#roomLimit:empty{display:none} @media(max-width:365px){html:lang(ms) dialog h3{font-size:23px}dialog{padding:14px}}
+.languages a{display:grid;place-items:center}.more{display:table;margin:16px 0 0}
+.whole{padding:clamp(38px,5vw,88px) 8%;gap:5vw;grid-template-columns:1.3fr 1fr;background:#f6eddf}
+.whole img{display:block;width:100%;max-height:54svh;object-fit:contain}
+.whole h1,html:lang(zh) .whole h1,html:lang(ms) .whole h1{font-size:clamp(44px,5.7vw,95px);margin:20px 0 24px}
+.whole h1 i{display:block}.whole p{max-width:610px}
+.planning{padding-block:60px;align-items:start}
+.planning h2{font-size:clamp(36px,4vw,70px);margin:0 0 20px}
+.planning h3{font-size:30px;margin:22px 0 12px}
+.planning .link{display:inline-block;margin-bottom:18px}
+.wide-photo{width:100%;aspect-ratio:1.45;object-fit:cover}
+@media(max-width:950px){.whole{position:relative;display:block;padding:42px 6%}.whole img{position:absolute;right:4%;top:18px;width:16%;max-height:92px}.whole h1{max-width:85%}.whole .label{max-width:78%}.planning{padding-block:42px}}
